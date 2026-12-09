@@ -8,7 +8,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  IMAGE_NAME: ${{ secrets.DOCKERHUB_USERNAME }}/new-api
+  # The new-api project publishes its upstream image through separate workflows.
+  IMAGE_NAME: foxtwobao/tokenone
 
 jobs:
   publish:

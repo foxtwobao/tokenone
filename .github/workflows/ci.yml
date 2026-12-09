@@ -113,7 +113,7 @@ jobs:
     name: Publish Docker image
     needs: [backend, frontend]
     if: >-
-      github.repository == 'foxtwobao/newapi' &&
+      github.repository_id == '1272862872' &&
       github.event_name != 'pull_request' &&
       (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master' || startsWith(github.ref, 'refs/tags/v'))
     uses: ./.github/workflows/docker-hub.yml
